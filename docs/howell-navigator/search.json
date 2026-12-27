@@ -1,0 +1,42 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Howell’s A Grammar of the Classical Arabic Language",
+    "section": "",
+    "text": "About this project\nبسم الله الرحمن الرحيم\nMortimer Sloper Howell (Wikipedia entry) published his A Grammar of the Classical Arabic Language from 1880–1911.\nIt has more than 4000 pages printed across 7 books. The scanned PDFs are hosted at: https://archive.org/details/howellarabicgrammar2013.\nThis Quarto book aims to make his work more navigable.\nHere is a summary breakdown of the parts and sections into the individually bound books:\nFor links to the individual sections, I build upon the work done by Aasim Iqbal (جزاه الله خيرًا) published on his site and hosted at https://archive.org/details/AI2_reuploads2.\nFor an interesting read on Howell’s methodology vis-a-vis contemporary trends in the Western study of Arabic grammar, see:\nAnother interesting general read:",
+    "crumbs": [
+      "About this project"
+    ]
+  },
+  {
+    "objectID": "index.html#how-to-use-this-web-book",
+    "href": "index.html#how-to-use-this-web-book",
+    "title": "Howell’s A Grammar of the Classical Arabic Language",
+    "section": "How to use this web-book",
+    "text": "How to use this web-book\n\nNavigating\nIn order to use this web-book, first navigate to the chapter from the sidebar on the left. It will open a chapter page with two frames:\n\nThe frame on the left is an embedded PDF of the combined table of contents (ToC).\nThe frame on the right either:\n\nOpens that chapter, if it has only one section.\nOr it lists links to the sections contained in that chapter. Scroll through the ToC to determine your desired section number. And click on the link for your desired section number to open it in that frame. In order to go back to the clickable section list, click the back button on your browser.\n\n\n\n\nLinking to a specific page\nIn order to link to a specific page within a chapter, append ?page= followed by the page number to the URL. The page number is the one listed on the horizontal progress bar on archive.org.\nFor example: https://adamiturabi.github.io/howell-navigator/content/1-03-0.html?page=179\nThis opens page 179 of Book 1 according to the numbering of archive.org (which more-or-less corresponds to the page number of the PDF). This happens to be printed page 6.\nThere is no bounds checking, so you’ll have to make sure you’re linking within the right chapter/book.",
+    "crumbs": [
+      "About this project"
+    ]
+  },
+  {
+    "objectID": "index.html#notes-regarding-the-text",
+    "href": "index.html#notes-regarding-the-text",
+    "title": "Howell’s A Grammar of the Classical Arabic Language",
+    "section": "Notes regarding the text",
+    "text": "Notes regarding the text\n\nNumbers in square brackets in running text, for example “[402]”, are a cross-reference to that section number.\nHowell’s own opinions are within brackets.",
+    "crumbs": [
+      "About this project"
+    ]
+  },
+  {
+    "objectID": "index.html#other-high-quality-scans-and-ocr",
+    "href": "index.html#other-high-quality-scans-and-ocr",
+    "title": "Howell’s A Grammar of the Classical Arabic Language",
+    "section": "Other high quality scans and OCR",
+    "text": "Other high quality scans and OCR\n\nBook 1: https://archive.org/details/dli.ernet.238520\nBook 2: https://archive.org/details/in.ernet.dli.2015.7002\nBook 3:\nBook 4: https://archive.org/details/grammarofclassic00howeuoft, https://archive.org/details/in.ernet.dli.2015.7003\nBook 5: https://archive.org/details/p2grammarofclass00howeuoft\nBook 6: https://archive.org/details/p1grammarofclass04howeuoft\nBook 7: https://archive.org/details/p2grammarofclass04howeuoft\n\nMaybe try running Tesseract OCR (with eng+ara language tags), or a cloud OCR to digitize.",
+    "crumbs": [
+      "About this project"
+    ]
+  }
+]

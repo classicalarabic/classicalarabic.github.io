@@ -1,0 +1,42 @@
+project:
+  type: website
+  output-dir: docs
+  #post-render:
+  #  - "cp google82f5d2482ec76558.html docs"
+
+website:
+  title: Learn Classical Arabic
+  site-url: https://classicalarabic.github.io/
+  navbar:
+    background: primary
+    search: true
+    right:
+    - href: index.qmd
+      text: Home
+    - text: Books
+      menu:
+      - href: arabic-first-course-book/index.html
+        text: A First Course in Standard Classical Arabic
+      #- href: arabic-tutorial-book/index.html
+      #  text: A Second Course in Standard Classical Arabic
+      - href: howell-navigator/index.html
+        text: Howell's A Grammar of the Classical Arabic Language
+    - href: about.qmd
+      text: About
+
+format:
+  html:
+    mainfont: "CharisW"
+    mainfontoptions: Numbers=OldStyle
+    sansfont: "CharisW"
+    monofont: "DejaVu Sans Mono" # set size in CSS using class "sourceCode"
+    linkcolor: "hsl(210,10.3448275862%,47.7450980392%)" # obtained by inspecting webpage
+    theme:
+      - cosmo
+      - brand
+      - srchtml/custom.scss
+    css: srchtml/styles.css
+    toc: true
+
+
+

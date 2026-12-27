@@ -1,0 +1,15 @@
+---
+title: "Learn Classical Arabic"
+---
+
+بسم الله الرحمن الرحيم
+
+Welcome to my website for learning Classical Arabic.
+
+Here are some books to help you in your Arabic learning journey:
+
+* [_A First Course in Standard Classical Arabic_](https://classicalarabic.github.io/arabic-first-course-book/) (work-in-progress)
+* [Howell's _A Grammar of the Classical Arabic Language_](https://classicalarabic.github.io/howell-navigator/)
+
+They are also accesible via the Books button in the top navigation bar.
+
